@@ -1,0 +1,9 @@
+{
+  "name": "XX AP Invoice Flow 01",
+  "code": "XX_WGT_FLOW_APP_01",
+  "specification": "{\"applicationMetadata\": {\"title\": \"AP Invoice Flow: Sankey and Multi Record\", \"enableFileUpload\": false, \"pagePattern\": \"swimlanesPattern\", \"pageConfig\": {\"agentContainers\": [{\"id\": \"container-xx-wgt-sankey\", \"title\": \"Sankey: Supplier to payment status\", \"agents\": [\"agent-xx-wgt-sankey\"]}, {\"id\": \"container-xx-wgt-multirecord\", \"title\": \"Multi record: Top 10 flows\", \"agents\": [\"agent-xx-wgt-multirecord\"]}], \"layout\": \"2\", \"firstLane\": [\"container-xx-wgt-sankey\"], \"secondLane\": [\"container-xx-wgt-multirecord\"]}, \"agents\": {\"agent-xx-wgt-sankey\": {\"agent\": \"XX_WGT_SANKEY_WF_01\", \"name\": \"XX WGT 2a Sankey 01\", \"description\": \"Widgets showcase, part 2: a Sankey diagram of invoice amounts, supplier to business unit to payment status. Also answers questions and writes the app summary.\", \"includeInSummary\": true, \"includeInActions\": true, \"includeInCommunications\": true}, \"agent-xx-wgt-multirecord\": {\"agent\": \"XX_WGT_MULTIRECORD_WF_01\", \"name\": \"XX WGT 2b Multi Record 01\", \"description\": \"Widgets showcase, part 2: a multi record table with the top 10 flows (supplier, business unit, payment status).\", \"includeInSummary\": true, \"includeInActions\": true, \"includeInCommunications\": true}}, \"communications\": [], \"initiallyHideActions\": \"all\", \"autoTranslate\": true, \"queryAgent\": \"XX_WGT_SANKEY_WF_01\", \"summary\": {\"agentCode\": \"XX_WGT_SANKEY_WF_01\"}}}",
+  "internalName": "XX AP Invoice Flow 01",
+  "version": 1,
+  "internalDescription": "Widgets showcase part 2 on AP invoices, CoE pattern: Sankey and multi record, one workflow each.",
+  "status": "DRAFT"
+}
