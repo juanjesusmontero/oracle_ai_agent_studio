@@ -1,0 +1,9 @@
+{
+  "name": "XX AP Invoices on Hold 01",
+  "code": "XX_WGT_HOLDS_APP_01",
+  "specification": "{\"applicationMetadata\": {\"title\": \"AP Invoices on Hold: Multi Record, Record and Message List\", \"enableFileUpload\": false, \"pagePattern\": \"swimlanesPattern\", \"pageConfig\": {\"agentContainers\": [{\"id\": \"container-xx-wgt-holds\", \"title\": \"Multi record: Invoices with open holds\", \"agents\": [\"agent-xx-wgt-holds\"]}], \"layout\": \"1\", \"firstLane\": [\"container-xx-wgt-holds\"], \"secondLane\": []}, \"agents\": {\"agent-xx-wgt-holds\": {\"agent\": \"XX_WGT_HOLDS_WF_01\", \"name\": \"XX WGT 3 Invoice Holds 01\", \"description\": \"Widgets showcase, part 3: invoices with open holds (multi record). Clicking a row shows the invoice (record) and its holds (message list). Also answers questions and writes the app summary.\", \"includeInSummary\": true, \"includeInActions\": false, \"includeInCommunications\": false}}, \"communications\": [], \"templates\": [], \"actions\": [{\"id\": \"b3a1c2d4-0301-4c11-9a51-0b7e3c2d9a01\", \"code\": \"xxWgtOpenInvoice\", \"displayName\": \"Open invoice\", \"description\": \"Show the selected invoice and its open holds.\", \"events\": {\"onInvoke\": [{\"id\": \"b3a1c2d4-0301-4c11-9a51-0b7e3c2d9a02\", \"type\": \"agentCommand\", \"params\": {\"sendPayloadAsContext\": true}}]}}], \"initiallyHideActions\": \"all\", \"autoTranslate\": true, \"queryAgent\": \"XX_WGT_HOLDS_WF_01\", \"summary\": {\"agentCode\": \"XX_WGT_HOLDS_WF_01\"}}}",
+  "internalName": "XX AP Invoices on Hold 01",
+  "version": 1,
+  "internalDescription": "Widgets showcase part 3 on AP invoices, CoE pattern: multi record with row drill-down to a record and a message list.",
+  "status": "DRAFT"
+}

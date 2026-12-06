@@ -1,0 +1,9 @@
+{
+  "name": "XX AP Invoice Validation 05",
+  "code": "XX_WGT_VALIDATE_APP_05",
+  "specification": "{\"applicationMetadata\": {\"title\": \"AP Invoice Validation: Multi Record, Change List and Record\", \"enableFileUpload\": false, \"pagePattern\": \"swimlanesPattern\", \"pageConfig\": {\"agentContainers\": [{\"id\": \"container-xx-wgt-validate\", \"title\": \"Multi record: Invoices to validate\", \"agents\": [\"agent-xx-wgt-validate\"]}], \"layout\": \"1\", \"firstLane\": [\"container-xx-wgt-validate\"], \"secondLane\": []}, \"agents\": {\"agent-xx-wgt-validate\": {\"agent\": \"XX_WGT_VALIDATE_WF_05\", \"name\": \"XX WGT 4 Validate Invoice 05\", \"description\": \"Widgets showcase, part 4: invoices to validate (multi record) with a Validate button. The button validates the invoice in Oracle Fusion and shows before and after (change list) and the invoice (record). Also answers questions and writes the summary.\", \"includeInSummary\": true, \"includeInActions\": false, \"includeInCommunications\": false}}, \"communications\": [], \"templates\": [], \"actions\": [{\"id\": \"c4b2d3e5-0401-4c11-9a51-0b7e3c2d9a01\", \"code\": \"xxWgtValidateInvoice\", \"displayName\": \"Validate invoice\", \"description\": \"Validate the selected invoice and show before and after.\", \"events\": {\"onInvoke\": [{\"id\": \"c4b2d3e5-0401-4c11-9a51-0b7e3c2d9a02\", \"type\": \"agentCommand\", \"params\": {\"sendPayloadAsContext\": true}}]}}], \"initiallyHideActions\": \"all\", \"autoTranslate\": true, \"queryAgent\": \"XX_WGT_VALIDATE_WF_05\", \"summary\": {\"agentCode\": \"XX_WGT_VALIDATE_WF_05\"}}}",
+  "internalName": "XX AP Invoice Validation 05",
+  "version": 1,
+  "internalDescription": "Widgets showcase part 4 on AP invoices, CoE pattern: multi record with a Validate button, change list (before and after) and record.",
+  "status": "DRAFT"
+}
